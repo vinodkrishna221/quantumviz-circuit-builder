@@ -1,0 +1,63 @@
+[
+   {
+    "id": "bell-state",
+    "title": "Bell State",
+    "category": "Education",
+    "description": "Creates an entangled Bell pair using H and CNOT gates",
+    "circuit": {
+      "qubits": 2,
+      "timesteps": 4,
+      "gates": [
+        { "id": "g1", "type": "H", "targets": [0], "timestep": 0 },
+        { "id": "g2", "type": "CNOT", "controls": [0], "targets": [1], "timestep": 1 }
+      ]
+    }
+  },
+  {
+    "id": "superposition",
+    "title": "Superposition",
+    "category": "Education", 
+    "description": "Places a single qubit in superposition with H gate",
+    "circuit": {
+      "qubits": 1,
+      "timesteps": 2,
+      "gates": [
+        { "id": "g1", "type": "H", "targets": [0], "timestep": 0 }
+      ]
+    }
+  },
+  {
+    "id": "entanglement",
+    "title": "Entanglement",
+    "category": "Research",
+    "description": "Demonstrates entanglement across multiple qubits",
+    "circuit": {
+      "qubits": 3,
+      "timesteps": 6,
+      "gates": [
+        { "id": "g1", "type": "H", "targets": [0], "timestep": 0 },
+        { "id": "g2", "type": "CNOT", "controls": [0], "targets": [1], "timestep": 1 },
+        { "id": "g3", "type": "CNOT", "controls": [1], "targets": [2], "timestep": 2 }
+      ]
+    }
+  },
+  {
+    "id": "grover",
+    "title": "Grover's Algorithm",
+    "category": "Research",
+    "description": "Quantum search algorithm for 2 qubits",
+    "circuit": {
+      "qubits": 2,
+      "timesteps": 8,
+      "gates": [
+        { "id": "g1", "type": "H", "targets": [0], "timestep": 0 },
+        { "id": "g2", "type": "H", "targets": [1], "timestep": 0 },
+        { "id": "g3", "type": "Z", "targets": [0], "timestep": 2 },
+        { "id": "g4", "type": "CNOT", "controls": [0], "targets": [1], "timestep": 3 },
+        { "id": "g5", "type": "H", "targets": [0], "timestep": 4 },
+        { "id": "g6", "type": "H", "targets": [1], "timestep": 4 }
+      ]
+    }
+  }
+]
+ 
